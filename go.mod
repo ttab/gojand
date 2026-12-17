@@ -6,7 +6,7 @@ require (
 	github.com/dop251/goja v0.0.0-20261217132333-11dd17a8cc3e
 	github.com/evanw/esbuild v0.28.2
 	github.com/microcosm-cc/bluemonday v1.0.27
-	github.com/ttab/newsdoc v1.1.0
+	github.com/ttab/newsdoc v1.1.1
 )
 
 require (
